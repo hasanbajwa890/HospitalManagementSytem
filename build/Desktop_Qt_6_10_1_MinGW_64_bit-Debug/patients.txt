@@ -1,0 +1,21 @@
+Name: Hassan
+Age: 19
+Disease: Nothing
+------------------------
+Name: Sharyar
+Age: 20
+Disease: StudyPhobia
+------------------------
+Name: Maaz
+Age: 18
+Disease: Admission
+------------------------
+Name: zain
+Age: 20
+Disease: ISSB
+------------------------
+ID: 100
+Name: Akbar
+Age: 32
+Disease: Epilipsy
+------------------------
